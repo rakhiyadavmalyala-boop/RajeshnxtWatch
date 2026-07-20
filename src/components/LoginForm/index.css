@@ -1,0 +1,94 @@
+.login-bg-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.login-bg-light {
+  background-color: #f9f9f9;
+}
+.login-bg-dark {
+  background-color: #212121;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+.form-light {
+  background-color: #ffffff;
+}
+.form-dark {
+  background-color: #000000;
+}
+
+.login-logo {
+  width: 150px;
+  align-self: center;
+  margin-bottom: 30px;
+}
+
+.input-label {
+  font-size: 12px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+.label-light {
+  color: #475569;
+}
+.label-dark {
+  color: #ffffff;
+}
+
+.input-field {
+  padding: 10px;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  background-color: transparent;
+  outline: none;
+}
+.input-light {
+  color: #1e293b;
+}
+.input-dark {
+  color: #ffffff;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.checkbox-label {
+  font-size: 14px;
+  margin-left: 5px;
+}
+.checkbox-light {
+  color: #1e293b;
+}
+.checkbox-dark {
+  color: #ffffff;
+}
+
+.login-button {
+  background-color: #3b82f6;
+  color: #ffffff;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.error-msg {
+  color: #ff0b37;
+  font-size: 12px;
+  margin-top: 5px;
+}

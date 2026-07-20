@@ -1,0 +1,22 @@
+.trending-container { display: flex; flex-direction: column; min-height: 100vh; }
+.trending-main { display: flex; flex: 1; }
+.trending-right { flex: 1; overflow-y: auto; height: 90vh; }
+
+.trending-banner {
+  display: flex; align-items: center; padding: 20px 40px;
+}
+.banner-light { background-color: #f1f1f1; }
+.banner-dark { background-color: #181818; }
+.trending-main-light { background-color: #f9f9f9; }
+.trending-main-dark { background-color: #0f0f0f; }
+
+.icon-bg-light { background-color: #e2e8f0; padding: 15px; border-radius: 50%; margin-right: 20px;}
+.icon-bg-dark { background-color: #000000; padding: 15px; border-radius: 50%; margin-right: 20px;}
+
+.trending-title-light { color: #1e293b; font-size: 24px; }
+.trending-title-dark { color: #ffffff; font-size: 24px; }
+
+.trending-list { list-style-type: none; padding: 40px; }
+.trending-card { display: flex; gap: 20px; margin-bottom: 40px; text-decoration: none;}
+.trending-thumb { width: 350px; max-width: 100%; border-radius: 8px; }
+@media (max-width: 576px) { .trending-card { flex-direction: column; } .trending-thumb { width: 100%;} }

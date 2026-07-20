@@ -1,0 +1,34 @@
+.failure-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  min-height: 60vh;
+}
+
+.failure-image {
+  width: 280px;
+  max-width: 100%;
+  margin-bottom: 20px;
+}
+
+.failure-heading {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.failure-description {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 16px;
+}
+
+.retry-button {
+  background-color: #4f46e5;
+  color: #ffffff;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-weight: 500;
+}

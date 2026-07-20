@@ -1,0 +1,10 @@
+.not-found-container {
+  display: flex; flex-direction: column; min-height: 100vh;
+}
+.nf-main { display: flex; flex: 1; }
+.nf-content {
+  flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center;
+}
+.nf-light { background-color: #f9f9f9; color: #1e293b; }
+.nf-dark { background-color: #0f0f0f; color: #ffffff; }
+.nf-image { width: 400px; max-width: 90%; margin-bottom: 20px;}

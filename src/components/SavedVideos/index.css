@@ -1,0 +1,13 @@
+.saved-videos-container {
+  background-color: #f9f9f9;
+  padding: 20px;
+}
+
+.videos-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.video-card {
+  margin-bottom: 20px;
+}

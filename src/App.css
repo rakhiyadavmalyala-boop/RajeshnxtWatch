@@ -1,0 +1,64 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style-type: none;
+}
+
+button {
+  cursor: pointer;
+  outline: none;
+  border: none;
+  background: transparent;
+}
+
+/* Loader Container */
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50vh;
+  width: 100%;
+}
+
+/* Popup Overlay Customization */
+.popup-content {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 24px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.popup-content p {
+  font-size: 16px;
+  color: #00306e;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.popup-content button {
+  padding: 8px 16px;
+  margin: 0 8px;
+  border-radius: 4px;
+  font-weight: 600;
+}

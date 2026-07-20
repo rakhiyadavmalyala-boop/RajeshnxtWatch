@@ -4,8 +4,12 @@
   align-items: center;
   padding: 15px 30px;
 }
-.navbar-light { background-color: #ffffff; }
-.navbar-dark { background-color: #212121; }
+.navbar-light {
+  background-color: #ffffff;
+}
+.navbar-dark {
+  background-color: #212121;
+}
 
 .header-logo {
   width: 150px;
@@ -23,8 +27,12 @@
   cursor: pointer;
   font-size: 24px;
 }
-.theme-btn-light { color: #000000; }
-.theme-btn-dark { color: #ffffff; }
+.theme-btn-light {
+  color: #000000;
+}
+.theme-btn-dark {
+  color: #ffffff;
+}
 
 .profile-image {
   width: 30px;

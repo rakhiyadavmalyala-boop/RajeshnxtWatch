@@ -8,8 +8,12 @@
   display: flex;
   flex: 1;
 }
-.gaming-main-light { background-color: #f9f9f9; }
-.gaming-main-dark { background-color: #0f0f0f; }
+.gaming-main-light {
+  background-color: #f9f9f9;
+}
+.gaming-main-dark {
+  background-color: #0f0f0f;
+}
 
 .gaming-right-column {
   flex: 1;
@@ -24,8 +28,12 @@
   align-items: center;
   padding: 20px 40px;
 }
-.banner-light { background-color: #f1f1f1; }
-.banner-dark { background-color: #181818; }
+.banner-light {
+  background-color: #f1f1f1;
+}
+.banner-dark {
+  background-color: #181818;
+}
 
 .gaming-icon-container {
   padding: 15px;
@@ -35,15 +43,23 @@
   align-items: center;
   margin-right: 20px;
 }
-.icon-light { background-color: #e2e8f0; }
-.icon-dark { background-color: #000000; }
+.icon-light {
+  background-color: #e2e8f0;
+}
+.icon-dark {
+  background-color: #000000;
+}
 
 .gaming-header-text {
   font-size: 24px;
   margin: 0;
 }
-.text-light { color: #1e293b; }
-.text-dark { color: #ffffff; }
+.text-light {
+  color: #1e293b;
+}
+.text-dark {
+  color: #ffffff;
+}
 
 .gaming-video-list {
   list-style-type: none;

@@ -41,11 +41,19 @@
   cursor: pointer;
 }
 
-.nav-item-light { color: #000000; }
-.nav-item-dark { color: #ffffff; }
+.nav-item-light {
+  color: #000000;
+}
+.nav-item-dark {
+  color: #ffffff;
+}
 
-.nav-item-light:hover { background-color: #f1f5f9; }
-.nav-item-dark:hover { background-color: #424242; }
+.nav-item-light:hover {
+  background-color: #f1f5f9;
+}
+.nav-item-dark:hover {
+  background-color: #424242;
+}
 
 .nav-text {
   margin-left: 15px;
@@ -57,8 +65,12 @@
   padding: 20px;
 }
 
-.contact-light { color: #00306e; }
-.contact-dark { color: #ffffff; }
+.contact-light {
+  color: #00306e;
+}
+.contact-dark {
+  color: #ffffff;
+}
 
 .contact-heading {
   font-weight: bold;
